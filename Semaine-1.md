@@ -2,4 +2,8 @@ Lors de cette semaine, j'ai mis en place tout le projet grâce à [cette vidéo]
 
 J'ai ensuite suivi [cette vidéo](https://www.youtube.com/watch?v=pTJJsmejUOQ) afin de me permettre de créer [une application](https://www.youtube.com/watch?v=pTJJsmejUOQ) de base et apprendre les bases de Flutter.
 
+### Progression de l'accueil
 ![Image de l'accueil](https://cdn.discordapp.com/attachments/922658530014679041/1070174863018430594/image.png)
+
+### Progression de la page d'assignation d'horaires (sans fonctionnalités)
+![Image de la page d'assignation d'horaires](https://cdn.discordapp.com/attachments/922658530014679041/1070176735745822832/image.png)
