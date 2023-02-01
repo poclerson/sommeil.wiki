@@ -9,3 +9,10 @@ Au cours de ce début de semaine, j'ai commencé à créer une nouvelle page pou
 J'ai aussi commencé à apprendre la stylisation globale avec les `ThemeData` et les `ColorScheme` en Flutter, grâce à la [documentation Flutter](https://api.flutter.dev/flutter/material/ThemeData-class.html). 
 
 ![Code du ThemeData](https://cdn.discordapp.com/attachments/922658530014679041/1070183543629693029/image.png)
+
+### OOP
+La création des classes `Weekday` et `Schedule` m'a permis de renforcer mes connaissances en programmation orientée objet et avec l'API de gestion de fichiers Flutter, ce qui me sera très utile pour le reste de mon projet.
+![Classe Schedule](https://cdn.discordapp.com/attachments/922658530014679041/1070184217566253116/image.png)
+![Fichier JSON Schedule](https://cdn.discordapp.com/attachments/922658530014679041/1070184494713282620/image.png)
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/86995350/215938431-d40db312-ebed-43ff-898b-2b1d314595c1.png">
+)
