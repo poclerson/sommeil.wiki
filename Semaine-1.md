@@ -3,7 +3,7 @@ Lors de cette semaine, j'ai mis en place tout le projet grâce à [cette vidéo]
 
 
 # Tutoriel d'installation
-J'ai ensuite suivi [cette vidéo](https://www.youtube.com/watch?v=pTJJsmejUOQ) afin de me permettre de créer [une application](https://www.youtube.com/watch?v=pTJJsmejUOQ) de base et apprendre les bases de Flutter.
+J'ai ensuite suivi [cette vidéo](https://www.youtube.com/watch?v=pTJJsmejUOQ) afin de me permettre de créer [une application](https://github.com/poclerson/allo-flutter) de base et apprendre les bases de Flutter.
 
 
 # Design et méthode de travail
