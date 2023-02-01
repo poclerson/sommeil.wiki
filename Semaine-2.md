@@ -8,4 +8,4 @@ Au cours de ce début de semaine, j'ai commencé à créer une nouvelle page pou
 ### Styles
 J'ai aussi commencé à apprendre la stylisation globale avec les `ThemeData` et les `ColorScheme` en Flutter, grâce à la [documentation Flutter](https://api.flutter.dev/flutter/material/ThemeData-class.html). 
 
-[Code du ThemeData](https://cdn.discordapp.com/attachments/922658530014679041/1070183543629693029/image.png)
+![Code du ThemeData](https://cdn.discordapp.com/attachments/922658530014679041/1070183543629693029/image.png)
