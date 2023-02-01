@@ -2,6 +2,8 @@ Lors de cette semaine, j'ai mis en place tout le projet grâce à [cette vidéo]
 
 J'ai ensuite suivi [cette vidéo](https://www.youtube.com/watch?v=pTJJsmejUOQ) afin de me permettre de créer [une application](https://www.youtube.com/watch?v=pTJJsmejUOQ) de base et apprendre les bases de Flutter.
 
+J'ai aussi travaillé sur ma [maquette interactive](https://xd.adobe.com/view/ede75650-825b-494e-8268-4b4c8a74d7d4-b8b4/), que j'améliorerai au cours du projet. J'ai décidé de procéder ainsi puisque je ne m'y connais pas beaucoup avec Flutter, je préfère donc y aller au fur et à mesure afin de me permettre de juger si ce que je design est trop compliqué ou non. Ça me permet aussi d'adapter mon design en fonction de mes connaissances, voire avoir des nouvelles idées.
+
 ### Progression de l'accueil
 ![Image de l'accueil](https://cdn.discordapp.com/attachments/922658530014679041/1070174863018430594/image.png)
 
