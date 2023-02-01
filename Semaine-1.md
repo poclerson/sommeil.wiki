@@ -9,6 +9,7 @@ J'ai aussi travaillé sur ma [maquette interactive](https://xd.adobe.com/view/ed
 
 # Progression de la page `Home`
 La page `Home` peut désormais amener l'utilisateur vers les autres pages grâce aux boutons du bas, mais c'est la seule fonctionnalité qui a été intégrée.
+
 ![Image de l'accueil](https://cdn.discordapp.com/attachments/922658530014679041/1070174863018430594/image.png)
 
 # Progression de la page `Schedules`
