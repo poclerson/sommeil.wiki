@@ -19,7 +19,7 @@ La création des classes `Weekday` et `Schedule` m'a permis de renforcer mes con
 ## Fichier JSON généré par `Schedule`
 ![Fichier JSON Schedule](https://cdn.discordapp.com/attachments/922658530014679041/1070184494713282620/image.png)
 
-# Optimisation des pages `Schedules` et `NewSchedules`
+# Optimisation des pages `Schedules` et `NewSchedule`
 
 ## Automatisation
 Ces deux pages sont maintenant complètement optimisées afin de se mettre à jour automatiquement lorsque l'utilisateur ajoute/retire un horaire.
