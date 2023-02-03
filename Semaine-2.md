@@ -27,8 +27,8 @@ Ces deux pages sont maintenant complètement optimisées afin de se mettre à jo
 ## Page `NewSchedules`
 Les `Widgets` d'écriture de nom, de sélection de couleur et de sélection de temps sont tous fonctionnels. La seule fonctionnalité manquante pour ces pages s'agit de la possibilité d'ajouter une chanson d'après un lien Spotify. Je n'intégrerai pas cette fonctionnalité en priorité puisque l'application peut tout à fait fonctionner sans.
 
-### Widget d'écriture de nom afin de nommer l'horaire
+### `Widget` d'écriture de nom afin de nommer l'horaire
 ![Widget de sélection de texte](https://cdn.discordapp.com/attachments/922658530014679041/1070870317393793044/image.png)
 
-### Widget de sélection de temps
+### `Widget` de sélection de temps
 ![Widget de sélection de temps](https://cdn.discordapp.com/attachments/922658530014679041/1070870607513788456/image.png)
