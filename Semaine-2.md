@@ -24,7 +24,7 @@ La création des classes `Weekday` et `Schedule` m'a permis de renforcer mes con
 ## Automatisation
 Ces deux pages sont maintenant complètement optimisées afin de se mettre à jour automatiquement lorsque l'utilisateur ajoute/retire un horaire.
 
-## Page `NewSchedules`
+## Page `NewSchedule`
 Les `Widgets` d'écriture de nom, de sélection de couleur et de sélection de temps sont tous fonctionnels. La seule fonctionnalité manquante pour ces pages s'agit de la possibilité d'ajouter une chanson d'après un lien Spotify. Je n'intégrerai pas cette fonctionnalité en priorité puisque l'application peut tout à fait fonctionner sans.
 
 ### `Widget` d'écriture de nom afin de nommer l'horaire
