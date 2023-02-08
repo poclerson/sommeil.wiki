@@ -32,3 +32,13 @@ Les `Widgets` d'écriture de nom, de sélection de couleur et de sélection de t
 
 ### `Widget` de sélection de temps
 ![Widget de sélection de temps](https://cdn.discordapp.com/attachments/922658530014679041/1070870607513788456/image.png)
+
+## Actions dans `Schedule` et `NewSchedule`
+Pendant la fin de la semaine, j'ai debogué ces deux pages afin qu'elles fonctionnent complètement avec toutes les fonctionnalités que je voulais intégrer, sauf la chanson Spotify/alarme. On peut maintenant supprimer un horaire et le modifier. Faire une de ces deux actions modifiera aussi automatiquement les horaires appliqués dans les jours de la semaine.
+
+### Application d'horaires
+![Horaires appliqués](https://cdn.discordapp.com/attachments/922658530014679041/1072883033121751122/image.png)
+
+### Lorsque supprimés, ils disparaissent des jours de la semaine
+![Horaires supprimés](https://cdn.discordapp.com/attachments/922658530014679041/1072883280971575356/image.png)
+
