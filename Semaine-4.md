@@ -15,6 +15,15 @@ J'ai aussi commencé à travailler sur un système de notifications. Maintenant,
 
 La prochaine étape consistera à enregistrer l'heure à laquelle l'utilisateur est réellement aller se coucher et à envoyer une alarme lorsque c'est l'heure de se réveiller.
 
+### Défis techniques
+L'implémentation d'un système de notifications s'est avérée très difficile, puisque j'ai du modifier des préférences iOS dans les fichiers `Swift` du projet
+
+![Fichier Swift](https://cdn.discordapp.com/attachments/952688734778839040/1075424626450116689/image.png)
+
+J'ai aussi dû comprendre par moi-même le fonctionnement de `awesome_notifications` puisque la documentation date de la version `0.6.2` et que la version la plus récente avec plus de fonctionnalités est la version `0.7.4` qui change beaucoup de choses au `package`. Il s'agit aussi généralement d'un `package` peu utilisé, donc peu de personnes en parlent.
+
+![Classe Notifications](https://cdn.discordapp.com/attachments/952688734778839040/1075424901801971732/image.png)
+
 ### Lorsqu'on reçoit une notification
 ![Recevoir une notification](https://cdn.discordapp.com/attachments/952688734778839040/1075420033649483797/image.png)
 
