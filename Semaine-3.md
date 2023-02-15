@@ -27,3 +27,20 @@ J'ai aussi commencé à travailler sur mon TP2, pensant notamment à un logo.
 
 J'ai aussi commencé à travailler sur ma présentation. Je me suis beaucoup inspiré des règles de style `MaterialApp` (le package de `Widgets` Flutter que j'utilise).
 ![Exemple de diapositive du TP2](https://cdn.discordapp.com/attachments/952688734778839040/1075417120034271343/image.png)
+
+## Page `Settings`
+La page des réglages est maintenant presque terminée. Il ne manquera plus que, si j'implémente cette fonctionnalité, de rajouter la possibilité de relier un compte Spotify. On peut changer l'objectif de sommeil, qui, d'ailleurs, affichera une alerte si celui-ci n'est pas respecté lorsqu'on essaie de créer un horaire.
+
+### Page `Settings`
+![Page Settings](https://cdn.discordapp.com/attachments/952688734778839040/1075422941203922964/image.png)
+
+### Sélecteur de temps
+![Sélecteur de temps](https://cdn.discordapp.com/attachments/952688734778839040/1075423295161249933/image.png)
+
+## Thème clair
+J'ai aussi pensé au design et ai travaillé sur l'intégration d'un thème clair.
+
+### Exemples de pages avec le thème clair
+![Page Schedules avec le thème clair](https://cdn.discordapp.com/attachments/952688734778839040/1075423599571238992/image.png)
+![Page NewSchedule avec le thème clair](https://cdn.discordapp.com/attachments/952688734778839040/1075423850218651698/image.png)
+![Page Settings avec le thème clair](https://cdn.discordapp.com/attachments/952688734778839040/1075423652021030962/image.png)
