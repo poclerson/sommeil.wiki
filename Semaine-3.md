@@ -23,7 +23,7 @@ En rendant le `schedule` de `Weekday` `nullable` et en obligeant ses propriété
 J'ai aussi commencé à travailler sur mon TP2, pensant notamment à un logo. 
 
 ### Logo de mon application de gestion de sommeil
-![Logo] (https://cdn.discordapp.com/attachments/952688734778839040/1075416835899539466/image.png)
+![Logo](https://cdn.discordapp.com/attachments/952688734778839040/1075416835899539466/image.png)
 
 J'ai aussi commencé à travailler sur ma présentation. Je me suis beaucoup inspiré des règles de style `MaterialApp` (le package de `Widgets` Flutter que j'utilise).
 ![Exemple de diapositive du TP2](https://cdn.discordapp.com/attachments/952688734778839040/1075417120034271343/image.png)
