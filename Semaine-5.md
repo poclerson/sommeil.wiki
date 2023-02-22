@@ -28,13 +28,11 @@ Constructeur de `NotificationOptions`
 ## Documentation du code
 J'ai aussi commenté à documenter mon code, puisqu'il s'agit d'un des critères de remise. Je pense orienter ma documentation vers mes fichiers de classes de types de données plutôt que mes `widgets`. Pour moi, commenter des `widgets` reviendrait pas mal à commenter du HTML, ce que je considère un peu inutile (sauf pour identifier les grandes sections). Évidemment, je commenterai tout de même tout ce qui porte sur la logique du code.
 
-### Exemples de documentation de méthodes
-
-Méthode `addScheduled` du `NotificationController`
+### Méthode `addScheduled` du `NotificationController`
 ![addScheduled](https://cdn.discordapp.com/attachments/952688734778839040/1077952826778603642/image.png)
 
-Constructeur de `TimeInterval`
+### Constructeur de `TimeInterval`
 ![TimeInterval](https://cdn.discordapp.com/attachments/952688734778839040/1077962626119766058/image.png)
 
-Classe abstraite `TimeSlept`
+### Classe abstraite `TimeSlept`
 ![TimeSlept](https://cdn.discordapp.com/attachments/952688734778839040/1077963493975789630/image.png)
