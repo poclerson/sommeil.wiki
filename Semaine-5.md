@@ -30,3 +30,6 @@ Méthode `addScheduled` du `NotificationController`
 
 Constructeur de `TimeInterval`
 ![TimeInterval](https://cdn.discordapp.com/attachments/952688734778839040/1077962626119766058/image.png)
+
+Classe abstraite `TimeSlept`
+![TimeSlept](https://cdn.discordapp.com/attachments/952688734778839040/1077963493975789630/image.png)
