@@ -20,6 +20,11 @@ Le gestionnaire de notifications à horaire s'est avéré beaucoup moins perform
 
 ![Timer](https://cdn.discordapp.com/attachments/952688734778839040/1077951741015892018/image.png)
 
+`flutter_local_notifications` demande aussi d'envoyer des `NotificationDetails` demandant beaucoup d'initialisation à chaque envoi de notification, puisque le package permet d'envoyer des informations différentes pour Android, iOS, macOS, Linux et Windows. J'ai donc créé une classe `NotificationOptions` afin de les créer dynamiquement et de ne pas avoir à faire des conditions pour obtenir de l'information.
+
+Constructeur de `NotificationOptions`
+![NotificationOptions](https://cdn.discordapp.com/attachments/952688734778839040/1077964831556120666/image.png)
+
 ## Documentation du code
 J'ai aussi commenté à documenter mon code, puisqu'il s'agit d'un des critères de remise. Je pense orienter ma documentation vers mes fichiers de classes de types de données plutôt que mes `widgets`. Pour moi, commenter des `widgets` reviendrait pas mal à commenter du HTML, ce que je considère un peu inutile (sauf pour identifier les grandes sections). Évidemment, je commenterai tout de même tout ce qui porte sur la logique du code.
 
