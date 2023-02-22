@@ -55,3 +55,12 @@ Je trouvais que mes cases d'horaire n'étaient pas optimales, les boutons étaie
 
 ### Nouvelle interface de `NewSchedule`
 ![NewSchedule améliorée](https://cdn.discordapp.com/attachments/952688734778839040/1075421756669571082/image.png)
+
+## Débogage de `TimeInterval`
+À ma surprise, la classe `TimeInterval` ne fonctionnait pas correctement et décalait toutes mes données de manière inversement proportionnelle vers la droite (donc leurs « ajoutait » du temps). 
+
+J'ai donc réécrit la classe au complet en faisant des meilleures pratiques et en m'assurant d'obtenir les bonnes données.
+
+Le problème était que mes méthodes de calcul de différence de temps et de conversion de `TimeOfDay` vers `double` et autre ne convertissaient pas adéquatement, et que le calcul englobant le passage de 23:59 vers 00:00. Pour un ordinateur, 1h du matin est plus petit que 23h du soir, alors que 1h du matin se produit après dans mon cas. 
+
+![Constructeur de TimeInterval](https://cdn.discordapp.com/attachments/952688734778839040/1077962068671602862/image.png)
